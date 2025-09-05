@@ -5,7 +5,7 @@ const Video = () => {
     <div className='w-full h-full'>
       <video className='w-full h-full object-cover'
       autoPlay loop muted
-      src='../../../public/video/main-image.mp4'></video>
+      src='/k72-project/public/video/main-image.mp4'></video>
     </div>
   )
 }
