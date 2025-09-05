@@ -5,9 +5,4 @@ import tailwindcss from "@tailwindcss/vite";
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: "/", // ✅ refresh fix
-  build: {
-    outDir: "dist",
-    assetsDir: "", // ✅ isse videos/images directly dist me aayenge
-  },
 });
