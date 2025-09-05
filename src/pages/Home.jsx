@@ -7,7 +7,7 @@ const Home = () => {
   return (
     <div className="text-white">
       <div className="h-screen w-screen fixed">
-        <Video />
+        <Video></Video>
       </div>
       <div className="h-screen w-screen pb-5 overflow-hidden relative flex flex-col justify-between">
         <HomeHeroText></HomeHeroText>
