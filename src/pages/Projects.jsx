@@ -8,27 +8,27 @@ const Projects = () => {
   const projects = [
     {
       image1:
-        "../../public/images/project-image1.jpg",
+        "/images/project-image1.jpg",
       image2:
-        "../../public/images/project-image2.jpg",
+        "/images/project-image2.jpg",
     },
     {
       image1:
-        "../../public/images/project-image3.jpg",
+        "/images/project-image3.jpg",
       image2:
-        "../../public/images/project-image4.jpg",
+        "/images/project-image4.jpg",
     },
     {
       image1:
-        "../../public/images/project-image5.jpg",
+        "/images/project-image5.jpg",
       image2:
-        "../../public/images/project-image6.jpg",
+        "/images/project-image6.jpg",
     },
     {
       image1:
-        "../../public/images/project-image7.jpg",
+        "/images/project-image7.jpg",
       image2:
-        "../../public/images/project-image8.jpg",
+        "/images/project-image8.jpg",
     },
   ];
 
